@@ -1,3 +1,0 @@
- escreva("1 - Cadastrar Curriculo\n")
-        escreva("2 - Cadastrar Vaga\n")
-        escreva("3 - Sair\n")

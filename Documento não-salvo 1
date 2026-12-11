@@ -1,0 +1,3 @@
+escreva("Escolha uma opcao: ")
+        leia(opcao)
+
