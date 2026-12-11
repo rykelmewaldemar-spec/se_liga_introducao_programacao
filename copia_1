@@ -1,0 +1,71 @@
+programa {
+    funcao inicio() {
+
+        inteiro opcao
+        cadeia nome, cpf, email, telefone
+        cadeia profissao, escolaridade
+        cadeia empresa, cargo
+        real salario
+
+        escreva("====================================\n")
+        escreva("   SISTEMA DE CADASTRO DE CURRICULOS\n")
+        escreva("              E VAGAS\n")
+        escreva("====================================\n")
+
+        escreva("1 - Cadastrar Curriculo\n")
+        escreva("2 - Cadastrar Vaga\n")
+        escreva("3 - Sair\n")
+
+        escreva("Escolha uma opcao: ")
+        leia(opcao)
+
+        escolha(opcao) {
+
+            caso 1:
+                escreva("\n--- CADASTRO DE CURRICULO ---\n")
+
+                escreva("Digite seu nome: ")
+                leia(nome)
+
+                escreva("Digite seu CPF: ")
+                leia(cpf)
+
+                escreva("Digite seu email: ")
+                leia(email)
+
+                escreva("Digite seu telefone: ")
+                leia(telefone)
+
+                escreva("Digite sua profissao: ")
+                leia(profissao)
+
+                escreva("Digite sua escolaridade: ")
+                leia(escolaridade)
+
+                escreva("\nCurriculo cadastrado com sucesso!\n")
+                pare
+
+            caso 2:
+                escreva("\n--- CADASTRO DE VAGA ---\n")
+
+                escreva("Nome da empresa: ")
+                leia(empresa)
+
+                escreva("Cargo disponivel: ")
+                leia(cargo)
+
+                escreva("Salario oferecido: ")
+                leia(salario)
+
+                escreva("\nVaga cadastrada com sucesso!\n")
+                pare
+
+            caso 3:
+                escreva("Sistema encerrado!\n")
+                pare
+
+            caso contrario:
+                escreva("Opcao invalida!\n")
+        }
+    }
+}
