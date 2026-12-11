@@ -1,4 +1,3 @@
-escreva("====================================\n")
-        escreva("   SISTEMA DE CADASTRO DE CURRICULOS\n")
-        escreva("              E VAGAS\n")
-        escreva("====================================\n")
+ escreva("1 - Cadastrar Curriculo\n")
+        escreva("2 - Cadastrar Vaga\n")
+        escreva("3 - Sair\n")
