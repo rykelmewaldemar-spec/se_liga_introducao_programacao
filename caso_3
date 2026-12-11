@@ -1,0 +1,10 @@
+
+            caso 3:
+                escreva("Sistema encerrado!\n")
+                pare
+
+            caso contrario:
+                escreva("Opcao invalida!\n")
+        }
+    }
+}
