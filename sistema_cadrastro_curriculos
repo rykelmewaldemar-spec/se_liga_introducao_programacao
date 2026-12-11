@@ -1,0 +1,4 @@
+escreva("====================================\n")
+        escreva("   SISTEMA DE CADASTRO DE CURRICULOS\n")
+        escreva("              E VAGAS\n")
+        escreva("====================================\n")

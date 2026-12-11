@@ -1,8 +1,0 @@
-programa {
-    funcao inicio() {
-
-        inteiro opcao
-        cadeia nome, cpf, email, telefone
-        cadeia profissao, escolaridade
-        cadeia empresa, cargo
-        real salario
